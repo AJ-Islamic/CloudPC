@@ -564,7 +564,7 @@ jobs:
         continue-on-error: true
         env:
           GPU_API_KEY:  ${{ secrets.GPU_API_KEY }}
-          GPU_API_HOST: colab-ace
+          GPU_API_HOST: colab-ace-1
           GPU_API_PORT: '8000'
           GPU_COMMAND:  ${{ inputs.gpu_command }}
         run: |
@@ -658,7 +658,7 @@ jobs:
         env:
           MINUTES: ${{ inputs.session_minutes }}
           CUSTOM_USER: ${{ inputs.rdp_user }}
-          GPU_API_HOST: colab-ace
+          GPU_API_HOST: colab-ace-1
           GPU_API_PORT: '8000'
         run: |
           Write-Host "`n=== RDP ACCESS ==="
